@@ -1,0 +1,25 @@
+# Baseline: secrets, state, dependencies, build output, logs, personal archives
+.env
+.env.*
+!.env.example
+*.tfstate
+*.tfstate.*
+.terraform/
+node_modules/
+__pycache__/
+.venv/
+dist/
+build/
+*.log
+infra-private.md
+.claude/settings.local.json
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Claude Code and memory files - local only
+CLAUDE.md
+CLAUDE.local.md
+CLAUDE_*.md
+Memory.md
+.claude/
